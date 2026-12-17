@@ -43,6 +43,7 @@ A few standalone tools, pulled out of client work when they were generally usefu
 
 | Repo | What it does |
 |---|---|
+| [stagedirector](https://github.com/webdevs-net/stagedirector) | Deploy dashboard: local → staging → live through GitHub Actions, with code-owner approval, backups and one-click rollback |
 | [wp-google-images-sitemap](https://github.com/webdevs-net/wp-google-images-sitemap) | Adds the image sitemap WordPress core can't generate on its own |
 | [wp-strict-csp](https://github.com/webdevs-net/wp-strict-csp) | Strict nonce-based Content Security Policy for WordPress, as one must-use plugin |
 | [yt-downloader](https://github.com/webdevs-net/yt-downloader) | Self-hosted video/audio downloader, no ads, no rate limits |
