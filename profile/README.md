@@ -39,16 +39,33 @@ quality regressed.
 
 ## Open source
 
-A few standalone tools, pulled out of client work when they were generally useful:
+Free tools we built for our own work and client sites, released for anyone to use.
 
-| Repo | What it does |
-|---|---|
-| [stagedirector](https://github.com/webdevs-net/stagedirector) | Deploy dashboard: local → staging → live through GitHub Actions, with code-owner approval, backups and one-click rollback |
-| [wp-google-images-sitemap](https://github.com/webdevs-net/wp-google-images-sitemap) | Adds the image sitemap WordPress core can't generate on its own |
-| [wp-strict-csp](https://github.com/webdevs-net/wp-strict-csp) | Fixes WordPress's most-reported security hole, injected scripts (XSS): a strict nonce-based CSP in one must-use plugin |
-| [taildrop](https://github.com/webdevs-net/taildrop) | Drag a file in, get a link your tailnet can download: large files straight between machines, links that expire on their own |
-| [webPify](https://github.com/webdevs-net/webPify) | Batch WebP image conversion, in the browser |
-| [truemail-go](https://github.com/netdevs-net/truemail-go) | Self-hosted email validation service, no API keys or per-lookup fees |
+**Deploys**
+
+| Tool | What it does | License |
+|---|---|---|
+| [Stage Director](https://github.com/webdevs-net/stagedirector) | Deploy dashboard: code moves local → staging → live through GitHub Actions, with code-owner approval for live, automatic backups and one-click rollback | MIT |
+
+**WordPress**
+
+| Tool | What it does | License |
+|---|---|---|
+| [WP Strict CSP](https://github.com/webdevs-net/wp-strict-csp) | Fixes WordPress's most-reported security hole, injected scripts (XSS), with a strict nonce-based Content Security Policy in one must-use plugin | GPL-2.0 |
+| [WP Google Images Sitemap](https://github.com/webdevs-net/wp-google-images-sitemap) | Lists every image on your site in an XML sitemap, so Google Images can find and index them | GPL-2.0 |
+
+**Files and images**
+
+| Tool | What it does | License |
+|---|---|---|
+| [TailDrop²](https://github.com/webdevs-net/taildrop) | Drag a file in, get a link your tailnet can download: large files straight between machines, links that expire on their own | MIT |
+| [webPify](https://github.com/webdevs-net/webPify) | Drop images in, get WebP out: batch conversion, adjustable quality and optional resizing | MIT |
+
+**Email**
+
+| Tool | What it does | License |
+|---|---|---|
+| [truemail-go](https://github.com/netdevs-net/truemail-go) | Email validation you host yourself: no API keys, no per-lookup fees, no third party | MIT |
 
 ---
 
