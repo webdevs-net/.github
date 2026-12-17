@@ -59,7 +59,7 @@ Free tools we built for our own work and client sites, released for anyone to us
 | Tool | What it does | License |
 |---|---|---|
 | [TailDrop²](https://github.com/webdevs-net/taildrop) | Drag a file in, get a link your tailnet can download: large files straight between machines, links that expire on their own | MIT |
-| [webPify](https://github.com/webdevs-net/webPify) | Drop images in, get WebP out: batch conversion, adjustable quality and optional resizing | MIT |
+| [webPify](https://github.com/webdevs-net/webPify) | Drop images in, get WebP out: batch conversion in your browser, images never uploaded | MIT |
 
 **Email**
 
