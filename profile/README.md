@@ -45,7 +45,8 @@ A few standalone tools, pulled out of client work when they were generally usefu
 |---|---|
 | [stagedirector](https://github.com/webdevs-net/stagedirector) | Deploy dashboard: local → staging → live through GitHub Actions, with code-owner approval, backups and one-click rollback |
 | [wp-google-images-sitemap](https://github.com/webdevs-net/wp-google-images-sitemap) | Adds the image sitemap WordPress core can't generate on its own |
-| [wp-strict-csp](https://github.com/webdevs-net/wp-strict-csp) | Strict nonce-based Content Security Policy for WordPress, as one must-use plugin |
+| [wp-strict-csp](https://github.com/webdevs-net/wp-strict-csp) | Strict nonce-based Content Security Policy for WordPress, as one must-use plugin: no `unsafe-inline`, SRI for CDN scripts, report-only start |
+| [taildrop](https://github.com/webdevs-net/taildrop) | Drag a file in, get a link your tailnet can download: large files straight between machines, links that expire on their own |
 | [webPify](https://github.com/webdevs-net/webPify) | Batch WebP image conversion, in the browser |
 | [truemail-go](https://github.com/netdevs-net/truemail-go) | Self-hosted email validation service, no API keys or per-lookup fees |
 
